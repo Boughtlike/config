@@ -2,6 +2,7 @@
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
 # COUNT: 241
+
 # > OpenAI / ChatGPT / Sora
 HOST,chat.com
 HOST-SUFFIX,chatgpt.com
