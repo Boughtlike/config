@@ -1,0 +1,31 @@
+# NAME: AI Rules - 生成式创作（图像 / 视频 / 音频 / 设计）
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 23
+# > 图像生成
+HOST-SUFFIX,bfl.ai
+HOST-SUFFIX,civitai.com
+HOST-SUFFIX,clipdrop.co
+HOST-SUFFIX,firefly.adobe.com
+HOST-SUFFIX,firefly.adobe.io
+HOST-SUFFIX,ideogram.ai
+HOST-SUFFIX,leonardo.ai
+HOST-SUFFIX,openart.ai
+HOST-SUFFIX,pika.art
+HOST-SUFFIX,recraft.ai
+HOST-SUFFIX,stability.ai
+# > 视频生成
+HOST-SUFFIX,heygen.com
+HOST-SUFFIX,lumalabs.ai
+HOST-SUFFIX,runway.com
+HOST-SUFFIX,runwayml.com
+HOST-SUFFIX,synthesia.io
+# > 音频与语音
+HOST-SUFFIX,descript.com
+HOST-SUFFIX,suno.ai
+HOST-SUFFIX,suno.com
+HOST-SUFFIX,udio.com
+# > 设计工作流
+HOST-SUFFIX,comfy.org
+HOST-SUFFIX,comfyregistry.org
+HOST-SUFFIX,lovart.ai

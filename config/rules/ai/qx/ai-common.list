@@ -1,0 +1,17 @@
+# NAME: AI Rules - 跨厂商共用基础设施（含 Apple 智能中转）
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 10
+# > Apple 智能中转
+HOST-SUFFIX,apple-relay.akamaized.net
+HOST-SUFFIX,apple-relay.cloudflare.com
+HOST-SUFFIX,apple-relay.fastly-edge.com
+# > MCP 协议
+HOST-SUFFIX,modelcontextprotocol.com
+HOST-SUFFIX,modelcontextprotocol.io
+HOST-SUFFIX,modelcontextprotocol.net
+HOST-SUFFIX,modelcontextprotocol.org
+# > 反爬与实时通信
+HOST-SUFFIX,client-api.arkoselabs.com
+HOST-SUFFIX,host.livekit.cloud
+HOST-SUFFIX,turn.livekit.cloud

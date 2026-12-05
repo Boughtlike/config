@@ -1,0 +1,62 @@
+# NAME: AI Rules - Google Gemini / DeepMind / NotebookLM / Labs
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 51
+# > Gemini 网页端
+HOST-SUFFIX,bard.google.com
+HOST-SUFFIX,gemini.google
+HOST-SUFFIX,gemini.google.com
+HOST,geminiweb-pa.clients.google.com
+HOST-SUFFIX,gemini.gstatic.com
+HOST,geminiweb-pa.clients6.google.com
+# > AI Studio / MakerSuite
+HOST-SUFFIX,ai.google.dev
+HOST-SUFFIX,aistudio.google.com
+HOST-SUFFIX,makersuite.google.com
+HOST,alkalicore-pa.clients6.google.com
+HOST,alkalimakersuite-pa.clients6.google.com
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com
+# > NotebookLM
+HOST-SUFFIX,notebook.google
+HOST-SUFFIX,notebook.google.com
+HOST-SUFFIX,notebooklm.google
+HOST-SUFFIX,notebooklm.google.com
+HOST,notebooklm-pa.googleapis.com
+HOST,notebooklm.googleapis.com
+# > Gemini API 与 Cloud AI 后端
+HOST,appsgenaiserver-pa.clients.google.com
+HOST-SUFFIX,generativeai.google
+HOST-SUFFIX,aicode.googleapis.com
+HOST-SUFFIX,aida.googleapis.com
+HOST-SUFFIX,aisandbox-pa.googleapis.com
+HOST,antigravity-pa.googleapis.com
+HOST,antigravity.googleapis.com
+HOST,appsgenaiserver-pa.clients6.google.com
+HOST,appsgenaiserver-pa.googleapis.com
+HOST,cloudaicompanion.googleapis.com
+HOST,cloudcode-pa.googleapis.com
+HOST,daily-cloudcode-pa.googleapis.com
+HOST-SUFFIX,geller-pa.googleapis.com
+HOST-SUFFIX,generativelanguage.googleapis.com
+HOST-SUFFIX,labstailwind.pa.googleapis.com
+HOST-SUFFIX,proactivebackend-pa.googleapis.com
+HOST-SUFFIX,robinfrontend-pa.googleapis.com
+# > 实验产品（Labs / Jules / Flow / Opal / Stitch / Antigravity）
+HOST-SUFFIX,antigravity-unleash.goog
+HOST-SUFFIX,antigravity.google
+HOST-SUFFIX,antigravity.google.com
+HOST-SUFFIX,flow.google
+HOST-SUFFIX,flow.google.com
+HOST-SUFFIX,jules.google
+HOST-SUFFIX,jules.google.com
+HOST-SUFFIX,labs.google
+HOST-SUFFIX,labs.google.com
+HOST-SUFFIX,opal.google
+HOST-SUFFIX,opal.google.com
+HOST-SUFFIX,stitch.withgoogle.com
+# > DeepMind
+HOST-SUFFIX,deepmind.com
+HOST-SUFFIX,deepmind.google
+# > Gemma 与视觉智能
+HOST-SUFFIX,gemma.ai
+HOST,lens.google.com

@@ -1,0 +1,12 @@
+# NAME: AI Rules - xAI / Grok
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 6
+# > Grok 网页与客户端
+HOST-SUFFIX,grok.com
+HOST-SUFFIX,grok.x.com
+HOST-SUFFIX,grokipedia.com
+HOST-SUFFIX,grokusercontent.com
+# > xAI API
+HOST,api.x.ai
+HOST-SUFFIX,x.ai

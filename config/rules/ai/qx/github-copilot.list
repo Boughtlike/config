@@ -1,0 +1,12 @@
+# NAME: AI Rules - GitHub Copilot
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 6
+# > 接入端点
+HOST,api.githubcopilot.com
+HOST-SUFFIX,githubcopilot.com
+# > 代理与遥测
+HOST,copilot-proxy.githubusercontent.com
+HOST,copilot-telemetry-service.githubusercontent.com
+HOST,copilot-telemetry.githubusercontent.com
+HOST,copilot-workspace.githubnext.com

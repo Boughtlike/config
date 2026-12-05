@@ -1,0 +1,15 @@
+# NAME: AI Rules - Microsoft Copilot / Bing AI
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 8
+# > Copilot 客户端
+HOST-SUFFIX,copilot-stg.com
+HOST-SUFFIX,copilot.cloud.microsoft
+HOST-SUFFIX,copilot.com
+HOST-SUFFIX,copilot.microsoft.com
+# > Bing 与 M365 接入
+HOST,gateway.bingviz.microsoft.net
+HOST,self.events.data.microsoft.com
+# > 附件与实时会话
+HOST,copilotprodattachments.blob.core.windows.net
+HOST,production-copilot-host-westus.webpubsub.azure.com

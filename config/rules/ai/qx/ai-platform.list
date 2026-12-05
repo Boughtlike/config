@@ -1,0 +1,35 @@
+# NAME: AI Rules - 模型托管与推理平台 / 聚合入口
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 28
+# > 模型托管与推理
+HOST-SUFFIX,cerebras.ai
+HOST-SUFFIX,chutes.ai
+HOST-SUFFIX,deepinfra.com
+HOST-SUFFIX,fireworks.ai
+HOST-SUFFIX,h2o.ai
+HOST-SUFFIX,hermes-agent.nousresearch.com
+HOST-SUFFIX,hf.co
+HOST-SUFFIX,hf.space
+HOST-SUFFIX,huggingface.co
+HOST-SUFFIX,novita.ai
+HOST-SUFFIX,replicate.com
+HOST-SUFFIX,replicate.delivery
+HOST-SUFFIX,together.ai
+HOST-SUFFIX,together.xyz
+# > 模型厂商控制台
+HOST,chat.mistral.ai
+HOST-SUFFIX,cohere.ai
+HOST-SUFFIX,cohere.com
+HOST,console.mistral.ai
+HOST-SUFFIX,mistral.ai
+# > 本地运行与聚合入口
+HOST-SUFFIX,duck.ai
+HOST-SUFFIX,lmarena.ai
+HOST-SUFFIX,lmstudio.ai
+HOST-SUFFIX,ollama.com
+HOST-SUFFIX,openclaw.ai
+HOST-SUFFIX,phind.com
+HOST-SUFFIX,poe.com
+HOST-SUFFIX,poecdn.net
+HOST-SUFFIX,you.com

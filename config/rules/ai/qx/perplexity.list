@@ -1,0 +1,10 @@
+# NAME: AI Rules - Perplexity
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 5
+# > Perplexity
+HOST-SUFFIX,perplexity.ai
+HOST-SUFFIX,perplexity.com
+HOST-SUFFIX,pplx.ai
+HOST,ppl-ai-file-upload.s3.amazonaws.com
+HOST,pplx-res.cloudinary.com

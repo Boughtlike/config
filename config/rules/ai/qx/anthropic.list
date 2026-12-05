@@ -1,0 +1,20 @@
+# NAME: AI Rules - Anthropic / Claude
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 13
+# > Claude 网页与客户端
+HOST-SUFFIX,claude.ai
+HOST-SUFFIX,claude.app
+HOST-SUFFIX,claude.com
+HOST-SUFFIX,claudepages.dev
+HOST-SUFFIX,claudestudio.com
+HOST-SUFFIX,claudeusercontent.com
+# > Claude Code 与 MCP
+HOST-SUFFIX,claudemcpclient.com
+HOST-SUFFIX,claudemcpcontent.com
+# > Anthropic 官网与 CDN
+HOST-SUFFIX,anthropic.com
+HOST-SUFFIX,anthropic.team
+HOST,anthropic-com.ghost.io
+HOST,anthropic.com.cdn.cloudflare.net
+HOST,servd-anthropic-website.b-cdn.net

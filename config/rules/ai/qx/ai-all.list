@@ -1,0 +1,282 @@
+# NAME: AI Rules - All（QuantumultX 聚合）
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 235
+# > OpenAI / ChatGPT / Sora / ChatGPT 网页与客户端
+HOST-SUFFIX,chatgpt.com
+HOST-KEYWORD,chatgpt-async-webps-prod-
+HOST-SUFFIX,chatgpt.livekit.cloud
+# > OpenAI / ChatGPT / Sora / OpenAI API 与后端
+HOST-SUFFIX,openai.com
+HOST-SUFFIX,openai.org
+HOST-KEYWORD,openaicom-api-
+HOST,openai-api.arkoselabs.com
+HOST-SUFFIX,openai.com.cdn.cloudflare.net
+HOST-SUFFIX,openaiapi-site.azureedge.net
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+HOST,production-openaicom-storage.azureedge.net
+# > OpenAI / ChatGPT / Sora / 静态资源与对象存储
+HOST-SUFFIX,oaistatic.com
+HOST-SUFFIX,oaistatsig.com
+HOST-SUFFIX,oaiusercontent.com
+HOST,openaiassets.blob.core.windows.net
+HOST-SUFFIX,openaicom.imgix.net
+HOST,openaicomproductionae4b.blob.core.windows.net
+# > OpenAI / ChatGPT / Sora / Sora
+HOST-SUFFIX,sora.com
+# > Anthropic / Claude / Claude 网页与客户端
+HOST-SUFFIX,claude.ai
+HOST-SUFFIX,claude.app
+HOST-SUFFIX,claude.com
+HOST-SUFFIX,claudepages.dev
+HOST-SUFFIX,claudestudio.com
+HOST-SUFFIX,claudeusercontent.com
+# > Anthropic / Claude / Claude Code 与 MCP
+HOST-SUFFIX,claudemcpclient.com
+HOST-SUFFIX,claudemcpcontent.com
+# > Anthropic / Claude / Anthropic 官网与 CDN
+HOST-SUFFIX,anthropic.com
+HOST-SUFFIX,anthropic.team
+HOST,anthropic-com.ghost.io
+HOST,anthropic.com.cdn.cloudflare.net
+HOST,servd-anthropic-website.b-cdn.net
+# > Google Gemini / DeepMind / NotebookLM / Labs / Gemini 网页端
+HOST-SUFFIX,bard.google.com
+HOST-SUFFIX,gemini.google
+HOST-SUFFIX,gemini.google.com
+HOST,geminiweb-pa.clients.google.com
+HOST-SUFFIX,gemini.gstatic.com
+HOST,geminiweb-pa.clients6.google.com
+# > Google Gemini / DeepMind / NotebookLM / Labs / AI Studio / MakerSuite
+HOST-SUFFIX,ai.google.dev
+HOST-SUFFIX,aistudio.google.com
+HOST-SUFFIX,makersuite.google.com
+HOST,alkalicore-pa.clients6.google.com
+HOST,alkalimakersuite-pa.clients6.google.com
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com
+# > Google Gemini / DeepMind / NotebookLM / Labs / NotebookLM
+HOST-SUFFIX,notebook.google
+HOST-SUFFIX,notebook.google.com
+HOST-SUFFIX,notebooklm.google
+HOST-SUFFIX,notebooklm.google.com
+HOST,notebooklm-pa.googleapis.com
+HOST,notebooklm.googleapis.com
+# > Google Gemini / DeepMind / NotebookLM / Labs / Gemini API 与 Cloud AI 后端
+HOST,appsgenaiserver-pa.clients.google.com
+HOST-SUFFIX,generativeai.google
+HOST-SUFFIX,aicode.googleapis.com
+HOST-SUFFIX,aida.googleapis.com
+HOST-SUFFIX,aisandbox-pa.googleapis.com
+HOST,antigravity-pa.googleapis.com
+HOST,antigravity.googleapis.com
+HOST,appsgenaiserver-pa.clients6.google.com
+HOST,appsgenaiserver-pa.googleapis.com
+HOST,cloudaicompanion.googleapis.com
+HOST,cloudcode-pa.googleapis.com
+HOST,daily-cloudcode-pa.googleapis.com
+HOST-SUFFIX,geller-pa.googleapis.com
+HOST-SUFFIX,generativelanguage.googleapis.com
+HOST-SUFFIX,labstailwind.pa.googleapis.com
+HOST-SUFFIX,proactivebackend-pa.googleapis.com
+HOST-SUFFIX,robinfrontend-pa.googleapis.com
+# > Google Gemini / DeepMind / NotebookLM / Labs / 实验产品（Labs / Jules / Flow / Opal / Stitch / Antigravity）
+HOST-SUFFIX,antigravity-unleash.goog
+HOST-SUFFIX,antigravity.google
+HOST-SUFFIX,antigravity.google.com
+HOST-SUFFIX,flow.google
+HOST-SUFFIX,flow.google.com
+HOST-SUFFIX,jules.google
+HOST-SUFFIX,jules.google.com
+HOST-SUFFIX,labs.google
+HOST-SUFFIX,labs.google.com
+HOST-SUFFIX,opal.google
+HOST-SUFFIX,opal.google.com
+HOST-SUFFIX,stitch.withgoogle.com
+# > Google Gemini / DeepMind / NotebookLM / Labs / DeepMind
+HOST-SUFFIX,deepmind.com
+HOST-SUFFIX,deepmind.google
+# > Google Gemini / DeepMind / NotebookLM / Labs / Gemma 与视觉智能
+HOST-SUFFIX,gemma.ai
+HOST,lens.google.com
+# > xAI / Grok / Grok 网页与客户端
+HOST-SUFFIX,grok.com
+HOST-SUFFIX,grok.x.com
+HOST-SUFFIX,grokipedia.com
+HOST-SUFFIX,grokusercontent.com
+# > xAI / Grok / xAI API
+HOST,api.x.ai
+HOST-SUFFIX,x.ai
+# > Meta AI / Llama / Meta AI 网页与客户端
+HOST-SUFFIX,ai.meta.com
+HOST-SUFFIX,aidemos.meta.com
+HOST,imagine.meta.com
+HOST-SUFFIX,meta.ai
+HOST-SUFFIX,metaaiusercontent.com
+HOST-SUFFIX,metaaivm.com
+# > Meta AI / Llama / Llama 开发者
+HOST,ai.developer.meta.com
+HOST,developer.meta.com
+HOST-SUFFIX,llama.com
+HOST,llama.developer.meta.com
+HOST-SUFFIX,llamameta.net
+# > Meta AI / Llama / Facebook 内嵌与实时会话
+HOST,ar-genai.graph.meta.com
+HOST,genai-hatch-realtime.facebook.com
+HOST,meta-ai-realtime.facebook.com
+# > Microsoft Copilot / Bing AI / Copilot 客户端
+HOST-SUFFIX,copilot-stg.com
+HOST-SUFFIX,copilot.cloud.microsoft
+HOST-SUFFIX,copilot.com
+HOST-SUFFIX,copilot.microsoft.com
+# > Microsoft Copilot / Bing AI / Bing 与 M365 接入
+HOST,gateway.bingviz.microsoft.net
+HOST,self.events.data.microsoft.com
+# > Microsoft Copilot / Bing AI / 附件与实时会话
+HOST,copilotprodattachments.blob.core.windows.net
+HOST,production-copilot-host-westus.webpubsub.azure.com
+# > GitHub Copilot / 接入端点
+HOST,api.githubcopilot.com
+HOST-SUFFIX,githubcopilot.com
+# > GitHub Copilot / 代理与遥测
+HOST,copilot-proxy.githubusercontent.com
+HOST,copilot-telemetry-service.githubusercontent.com
+HOST,copilot-telemetry.githubusercontent.com
+HOST,copilot-workspace.githubnext.com
+# > Perplexity / Perplexity
+HOST-SUFFIX,perplexity.ai
+HOST-SUFFIX,perplexity.com
+HOST-SUFFIX,pplx.ai
+HOST,ppl-ai-file-upload.s3.amazonaws.com
+HOST,pplx-res.cloudinary.com
+# > AI 编程与开发工具 / Cursor
+HOST-SUFFIX,cursor-cdn.com
+HOST-SUFFIX,cursor.com
+HOST-SUFFIX,cursor.sh
+HOST-SUFFIX,cursorapi.com
+HOST-SUFFIX,cursorvm.com
+# > AI 编程与开发工具 / IDE 插件与代码助手（Cline / Continue / Zed / Cody / Tabnine 等）
+HOST-SUFFIX,ampcode.com
+HOST-SUFFIX,ampworkers.com
+HOST-SUFFIX,augmentcode.com
+HOST-SUFFIX,cline.bot
+HOST-SUFFIX,codeiumdata.com
+HOST-SUFFIX,coderabbit.ai
+HOST-SUFFIX,cody.dev
+HOST-SUFFIX,commandcode.ai
+HOST-SUFFIX,continue.dev
+HOST-SUFFIX,grazie.ai
+HOST-SUFFIX,kilo.ai
+HOST-SUFFIX,kilo.codes
+HOST-SUFFIX,kiro.dev
+HOST-SUFFIX,opencode.ai
+HOST-SUFFIX,qoder.com
+HOST-SUFFIX,sourcegraph.com
+HOST-SUFFIX,tabnine.com
+HOST-SUFFIX,zed.dev
+# > AI 编程与开发工具 / AI 应用生成（Replit / Bolt / Lovable / v0）
+HOST-SUFFIX,bolt.new
+HOST-SUFFIX,lovable.dev
+HOST-SUFFIX,repl.co
+HOST-SUFFIX,repl.it
+HOST-SUFFIX,replit.app
+HOST-SUFFIX,replit.com
+HOST-SUFFIX,replit.dev
+HOST-SUFFIX,v0.app
+HOST-SUFFIX,v0.dev
+# > AI 编程与开发工具 / Agent 框架
+HOST-SUFFIX,crewai.com
+HOST-SUFFIX,eigent.ai
+HOST-SUFFIX,factory.ai
+HOST-SUFFIX,langchain.com
+# > AI 编程与开发工具 / Amazon Q / CodeWhisperer
+HOST,aws-language-servers.us-east-1.amazonaws.com
+HOST,aws-toolkit-language-servers.amazonaws.com
+HOST,codewhisperer.us-east-1.amazonaws.com
+HOST,q-developer-integration.us-east-1.api.aws
+HOST-SUFFIX,q.eu-central-1.amazonaws.com
+HOST-SUFFIX,q.us-east-1.amazonaws.com
+# > 生成式创作（图像 / 视频 / 音频 / 设计） / 图像生成
+HOST-SUFFIX,bfl.ai
+HOST-SUFFIX,civitai.com
+HOST-SUFFIX,clipdrop.co
+HOST-SUFFIX,firefly.adobe.com
+HOST-SUFFIX,firefly.adobe.io
+HOST-SUFFIX,ideogram.ai
+HOST-SUFFIX,leonardo.ai
+HOST-SUFFIX,openart.ai
+HOST-SUFFIX,pika.art
+HOST-SUFFIX,recraft.ai
+HOST-SUFFIX,stability.ai
+# > 生成式创作（图像 / 视频 / 音频 / 设计） / 视频生成
+HOST-SUFFIX,heygen.com
+HOST-SUFFIX,lumalabs.ai
+HOST-SUFFIX,runway.com
+HOST-SUFFIX,runwayml.com
+HOST-SUFFIX,synthesia.io
+# > 生成式创作（图像 / 视频 / 音频 / 设计） / 音频与语音
+HOST-SUFFIX,descript.com
+HOST-SUFFIX,suno.ai
+HOST-SUFFIX,suno.com
+HOST-SUFFIX,udio.com
+# > 生成式创作（图像 / 视频 / 音频 / 设计） / 设计工作流
+HOST-SUFFIX,comfy.org
+HOST-SUFFIX,comfyregistry.org
+HOST-SUFFIX,lovart.ai
+# > 模型托管与推理平台 / 聚合入口 / 模型托管与推理
+HOST-SUFFIX,cerebras.ai
+HOST-SUFFIX,chutes.ai
+HOST-SUFFIX,deepinfra.com
+HOST-SUFFIX,fireworks.ai
+HOST-SUFFIX,h2o.ai
+HOST-SUFFIX,hermes-agent.nousresearch.com
+HOST-SUFFIX,hf.co
+HOST-SUFFIX,hf.space
+HOST-SUFFIX,huggingface.co
+HOST-SUFFIX,novita.ai
+HOST-SUFFIX,replicate.com
+HOST-SUFFIX,replicate.delivery
+HOST-SUFFIX,together.ai
+HOST-SUFFIX,together.xyz
+# > 模型托管与推理平台 / 聚合入口 / 模型厂商控制台
+HOST,chat.mistral.ai
+HOST-SUFFIX,cohere.ai
+HOST-SUFFIX,cohere.com
+HOST,console.mistral.ai
+HOST-SUFFIX,mistral.ai
+# > 模型托管与推理平台 / 聚合入口 / 本地运行与聚合入口
+HOST-SUFFIX,duck.ai
+HOST-SUFFIX,lmarena.ai
+HOST-SUFFIX,lmstudio.ai
+HOST-SUFFIX,ollama.com
+HOST-SUFFIX,openclaw.ai
+HOST-SUFFIX,phind.com
+HOST-SUFFIX,poe.com
+HOST-SUFFIX,poecdn.net
+HOST-SUFFIX,you.com
+# > 消费级 AI 应用 / 对话与陪伴
+HOST-SUFFIX,character.ai
+HOST-SUFFIX,inflection.ai
+HOST-SUFFIX,pi.ai
+# > 消费级 AI 应用 / 办公与写作
+HOST-SUFFIX,gamma.app
+HOST-SUFFIX,grammarly.com
+HOST-SUFFIX,jasper.ai
+HOST-SUFFIX,muse.ai
+HOST-SUFFIX,otter.ai
+# > 消费级 AI 应用 / 浏览器等其它
+HOST-SUFFIX,diabrowser.com
+HOST-SUFFIX,diabrowser.engineering
+HOST-SUFFIX,vibes.ai
+# > 跨厂商共用基础设施（含 Apple 智能中转） / Apple 智能中转
+HOST-SUFFIX,apple-relay.akamaized.net
+HOST-SUFFIX,apple-relay.cloudflare.com
+HOST-SUFFIX,apple-relay.fastly-edge.com
+# > 跨厂商共用基础设施（含 Apple 智能中转） / MCP 协议
+HOST-SUFFIX,modelcontextprotocol.com
+HOST-SUFFIX,modelcontextprotocol.io
+HOST-SUFFIX,modelcontextprotocol.net
+HOST-SUFFIX,modelcontextprotocol.org
+# > 跨厂商共用基础设施（含 Apple 智能中转） / 反爬与实时通信
+HOST-SUFFIX,client-api.arkoselabs.com
+HOST-SUFFIX,host.livekit.cloud
+HOST-SUFFIX,turn.livekit.cloud

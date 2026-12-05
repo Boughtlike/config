@@ -1,0 +1,51 @@
+# NAME: AI Rules - AI 编程与开发工具
+# TARGET: QuantumultX（host 原生语法，无需资源解析器）
+# UPDATED: 2026-12-05
+# COUNT: 42
+# > Cursor
+HOST-SUFFIX,cursor-cdn.com
+HOST-SUFFIX,cursor.com
+HOST-SUFFIX,cursor.sh
+HOST-SUFFIX,cursorapi.com
+HOST-SUFFIX,cursorvm.com
+# > IDE 插件与代码助手（Cline / Continue / Zed / Cody / Tabnine 等）
+HOST-SUFFIX,ampcode.com
+HOST-SUFFIX,ampworkers.com
+HOST-SUFFIX,augmentcode.com
+HOST-SUFFIX,cline.bot
+HOST-SUFFIX,codeiumdata.com
+HOST-SUFFIX,coderabbit.ai
+HOST-SUFFIX,cody.dev
+HOST-SUFFIX,commandcode.ai
+HOST-SUFFIX,continue.dev
+HOST-SUFFIX,grazie.ai
+HOST-SUFFIX,kilo.ai
+HOST-SUFFIX,kilo.codes
+HOST-SUFFIX,kiro.dev
+HOST-SUFFIX,opencode.ai
+HOST-SUFFIX,qoder.com
+HOST-SUFFIX,sourcegraph.com
+HOST-SUFFIX,tabnine.com
+HOST-SUFFIX,zed.dev
+# > AI 应用生成（Replit / Bolt / Lovable / v0）
+HOST-SUFFIX,bolt.new
+HOST-SUFFIX,lovable.dev
+HOST-SUFFIX,repl.co
+HOST-SUFFIX,repl.it
+HOST-SUFFIX,replit.app
+HOST-SUFFIX,replit.com
+HOST-SUFFIX,replit.dev
+HOST-SUFFIX,v0.app
+HOST-SUFFIX,v0.dev
+# > Agent 框架
+HOST-SUFFIX,crewai.com
+HOST-SUFFIX,eigent.ai
+HOST-SUFFIX,factory.ai
+HOST-SUFFIX,langchain.com
+# > Amazon Q / CodeWhisperer
+HOST,aws-language-servers.us-east-1.amazonaws.com
+HOST,aws-toolkit-language-servers.amazonaws.com
+HOST,codewhisperer.us-east-1.amazonaws.com
+HOST,q-developer-integration.us-east-1.api.aws
+HOST-SUFFIX,q.eu-central-1.amazonaws.com
+HOST-SUFFIX,q.us-east-1.amazonaws.com
