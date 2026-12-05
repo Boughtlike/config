@@ -41,7 +41,29 @@ QX 版条数更少，是因为 QX 里 `HOST` 与同名 `HOST-SUFFIX` 并存时�
 https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/anthropic.list, tag=AI-Anthropic, force-policy=人工智能, update-interval=86400, opt-parser=false, enabled=true
 ```
 
-策略名在引用处用 `force-policy` 指定，规则文件本身不带策略，所以同一份文件可以给不同策略组反复引用。
+**`force-policy` 不能省。** QX 要求每条规则都有对应策略，本规则集内不带策略，全靠引用处的 `force-policy` 指定；漏写会直接报错，开了解析器则会凭空生成一个同名策略组。同一个文件换不同的 `force-policy` 就能指向不同节点组。
+
+其余参数按需：
+
+| 参数 | 建议 | 原因 |
+|---|---|---|
+| `opt-parser` | `false` | 解析器会改写规则内的策略偏好，且不需要它——本规则集已是原生语法 |
+| `inserted-resource` | 不写（默认 `false`） | 开启会把 AI 规则插到本地规则之前，抢掉本地修正规则 |
+| `update-interval` | `86400` | 秒为单位；`-1` 表示不自动更新 |
+
+### QX 的匹配顺序
+
+开启「分流匹配优化」后，QX 是**按类型全局排序**，不是按文件内行序：
+
+```
+host > host-suffix > host-keyword / host-wildcard > geoip = ip-cidr > user-agent
+```
+
+所以：
+
+- 规则文件里 `HOST` 和 `HOST-SUFFIX` 谁写在前面不影响结果，这也是 QX 版能安全删掉冗余 `HOST` 行的依据。
+- 想让某个产品优先命中，靠的是 QX 里**拖动规则集条目的顺序**，不是文件内部排版。
+- 不开优化时，才退回「本地 > 远程 > final」加文件行序。
 
 ## 三、通用版引用
 
@@ -51,7 +73,7 @@ https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/anthrop
 |---|---|
 | Loon | `URL,policy=策略组,tag=AI-xxx,enabled=true` |
 | Surge | `RULE-SET,URL,策略组` |
-| QuantumultX | 建议直接用 `qx/` 版；通用版需开 `opt-parser=true` |
+| QuantumultX | 用 `qx/` 版。通用版必须开 `opt-parser=true` 靠解析器转译，还可能生成多余策略组 |
 
 ## 四、分发地址
 
