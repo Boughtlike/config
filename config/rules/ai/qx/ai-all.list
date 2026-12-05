@@ -1,7 +1,7 @@
 # NAME: AI Rules - All（QuantumultX 聚合）
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 235
+# COUNT: 236
 # > OpenAI / ChatGPT / Sora
 HOST-SUFFIX,chatgpt.com
 HOST-KEYWORD,chatgpt-async-webps-prod-
@@ -101,10 +101,13 @@ HOST-SUFFIX,x.ai
 # > Meta AI / Llama
 HOST-SUFFIX,ai.meta.com
 HOST-SUFFIX,aidemos.meta.com
+HOST-SUFFIX,atmeta.com
 HOST,imagine.meta.com
 HOST-SUFFIX,meta.ai
 HOST-SUFFIX,metaaiusercontent.com
 HOST-SUFFIX,metaaivm.com
+HOST-SUFFIX,muse.ai
+HOST-SUFFIX,vibes.ai
 HOST,ai.developer.meta.com
 HOST,developer.meta.com
 HOST-SUFFIX,llama.com
@@ -245,11 +248,9 @@ HOST-SUFFIX,pi.ai
 HOST-SUFFIX,gamma.app
 HOST-SUFFIX,grammarly.com
 HOST-SUFFIX,jasper.ai
-HOST-SUFFIX,muse.ai
 HOST-SUFFIX,otter.ai
 HOST-SUFFIX,diabrowser.com
 HOST-SUFFIX,diabrowser.engineering
-HOST-SUFFIX,vibes.ai
 
 # > 跨厂商共用基础设施（含 Apple 智能中转）
 HOST-SUFFIX,apple-relay.akamaized.net

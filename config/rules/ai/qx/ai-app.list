@@ -1,7 +1,7 @@
 # NAME: AI Rules - 消费级 AI 应用
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 11
+# COUNT: 9
 # > 对话与陪伴
 HOST-SUFFIX,character.ai
 HOST-SUFFIX,inflection.ai
@@ -10,9 +10,7 @@ HOST-SUFFIX,pi.ai
 HOST-SUFFIX,gamma.app
 HOST-SUFFIX,grammarly.com
 HOST-SUFFIX,jasper.ai
-HOST-SUFFIX,muse.ai
 HOST-SUFFIX,otter.ai
-# > 浏览器等其它
+# > 浏览器
 HOST-SUFFIX,diabrowser.com
 HOST-SUFFIX,diabrowser.engineering
-HOST-SUFFIX,vibes.ai

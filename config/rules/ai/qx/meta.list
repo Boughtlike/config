@@ -1,14 +1,18 @@
 # NAME: AI Rules - Meta AI / Llama
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 14
+# COUNT: 17
 # > Meta AI 网页与客户端
 HOST-SUFFIX,ai.meta.com
 HOST-SUFFIX,aidemos.meta.com
+HOST-SUFFIX,atmeta.com
 HOST,imagine.meta.com
 HOST-SUFFIX,meta.ai
 HOST-SUFFIX,metaaiusercontent.com
 HOST-SUFFIX,metaaivm.com
+# > Muse 与 Vibes
+HOST-SUFFIX,muse.ai
+HOST-SUFFIX,vibes.ai
 # > Llama 开发者
 HOST,ai.developer.meta.com
 HOST,developer.meta.com
