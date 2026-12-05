@@ -1,7 +1,7 @@
 # NAME: AI Rules - All（QuantumultX 聚合）
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 241
+# COUNT: 242
 
 # > OpenAI / ChatGPT / Sora
 HOST,chat.com
@@ -147,6 +147,7 @@ HOST,pplx-res.cloudinary.com
 # > Manus
 HOST-SUFFIX,manus.im
 HOST-SUFFIX,manuscdn.com
+HOST-SUFFIX,cue.im
 
 # > AI 编程与开发工具
 HOST-SUFFIX,cursor-cdn.com

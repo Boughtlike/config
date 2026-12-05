@@ -1,7 +1,9 @@
 # NAME: AI Rules - Manus
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 2
+# COUNT: 3
 # > 通用 Agent
 HOST-SUFFIX,manus.im
 HOST-SUFFIX,manuscdn.com
+# > Cue 个人生活 Agent
+HOST-SUFFIX,cue.im
