@@ -38,10 +38,12 @@ QX 版条数更少，是因为 QX 里 `HOST` 与同名 `HOST-SUFFIX` 并存时�
 `[filter_remote]` 引用写法：
 
 ```
-https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/anthropic.list, tag=AI-Anthropic, force-policy=人工智能, update-interval=86400, opt-parser=false, enabled=true
+https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/anthropic.list, tag=AI-Anthropic, force-policy=<你的策略组>, update-interval=86400, opt-parser=false, enabled=true
 ```
 
-**`force-policy` 不能省。** QX 要求每条规则都有对应策略，本规则集内不带策略，全靠引用处的 `force-policy` 指定；漏写会直接报错，开了解析器则会凭空生成一个同名策略组。同一个文件换不同的 `force-policy` 就能指向不同节点组。
+**`force-policy` 不能省。** QX 要求每条规则都有对应策略，本规则集内不带策略，全靠引用处的 `force-policy` 指定；漏写会直接报错，开了解析器则会凭空生成一个同名策略组。
+
+**每份文件各自设策略。** 文件内不写策略是刻意的：13 份可以分别指向不同节点组（比如 Claude 走美国原生 IP、Gemini 走日本、编程工具走低倍率），换策略只需在 QX 里改策略偏好，不用回头改文件。同一份文件也能被多处引用、各给不同策略。
 
 其余参数按需：
 
