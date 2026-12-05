@@ -1,0 +1,32 @@
+# AI 分流 · 模型托管与推理平台 / 聚合入口
+# 条数：28　生成：2026-12-05
+# 格式：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD，策略在客户端引用处指定
+
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN,chat.mistral.ai
+DOMAIN-SUFFIX,chutes.ai
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN,console.mistral.ai
+DOMAIN-SUFFIX,deepinfra.com
+DOMAIN-SUFFIX,duck.ai
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,h2o.ai
+DOMAIN-SUFFIX,hermes-agent.nousresearch.com
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,novita.ai
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,openclaw.ai
+DOMAIN-SUFFIX,phind.com
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,you.com

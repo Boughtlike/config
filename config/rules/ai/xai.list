@@ -1,0 +1,10 @@
+# AI 分流 · xAI / Grok
+# 条数：6　生成：2026-12-05
+# 格式：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD，策略在客户端引用处指定
+
+DOMAIN,api.x.ai
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,x.ai

@@ -1,0 +1,27 @@
+# AI 分流 · 生成式创作（图像 / 视频 / 音频 / 设计）
+# 条数：23　生成：2026-12-05
+# 格式：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD，策略在客户端引用处指定
+
+DOMAIN-SUFFIX,bfl.ai
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,comfy.org
+DOMAIN-SUFFIX,comfyregistry.org
+DOMAIN-SUFFIX,descript.com
+DOMAIN-SUFFIX,firefly.adobe.com
+DOMAIN-SUFFIX,firefly.adobe.io
+DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,lovart.ai
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,recraft.ai
+DOMAIN-SUFFIX,runway.com
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,synthesia.io
+DOMAIN-SUFFIX,udio.com

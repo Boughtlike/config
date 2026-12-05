@@ -1,0 +1,46 @@
+# AI 分流 · AI 编程与开发工具
+# 条数：42　生成：2026-12-05
+# 格式：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD，策略在客户端引用处指定
+
+DOMAIN-SUFFIX,ampcode.com
+DOMAIN-SUFFIX,ampworkers.com
+DOMAIN-SUFFIX,augmentcode.com
+DOMAIN,aws-language-servers.us-east-1.amazonaws.com
+DOMAIN,aws-toolkit-language-servers.amazonaws.com
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,cline.bot
+DOMAIN-SUFFIX,codeiumdata.com
+DOMAIN-SUFFIX,coderabbit.ai
+DOMAIN,codewhisperer.us-east-1.amazonaws.com
+DOMAIN-SUFFIX,cody.dev
+DOMAIN-SUFFIX,commandcode.ai
+DOMAIN-SUFFIX,continue.dev
+DOMAIN-SUFFIX,crewai.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,eigent.ai
+DOMAIN-SUFFIX,factory.ai
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,kilo.ai
+DOMAIN-SUFFIX,kilo.codes
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,langchain.com
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN,q-developer-integration.us-east-1.api.aws
+DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
+DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
+DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,repl.co
+DOMAIN-SUFFIX,repl.it
+DOMAIN-SUFFIX,replit.app
+DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,replit.dev
+DOMAIN-SUFFIX,sourcegraph.com
+DOMAIN-SUFFIX,tabnine.com
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,zed.dev
