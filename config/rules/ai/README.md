@@ -1,92 +1,81 @@
-# AI 分流规则（按产品拆分）
+# AI 分流规则（QuantumultX 专用）
 
-国外 AI 服务分流规则，按**产品/厂商**拆分为 13 份，文件内按产品线用 `# >` 小标题分区。
-
-分两套：根目录是 `DOMAIN` 语法三端通用版，`qx/` 是 QuantumultX 专用版（`HOST` 原生语法）。
+国外 AI 服务分流规则，按**产品/厂商**拆分 13 份，另有 1 份聚合。全部用 QX 原生 `HOST` 语法，不依赖资源解析器。
 
 ## 一、文件清单
 
-| 文件 | 通用版 | QX 版 | 覆盖 |
-|---|---:|---:|---|
-| `openai.list` | 22 | 18 | OpenAI / ChatGPT / Sora |
-| `anthropic.list` | 13 | 13 | Anthropic / Claude |
-| `google.list` | 69 | 51 | Gemini / DeepMind / NotebookLM / AI Studio / Labs / Antigravity |
-| `xai.list` | 6 | 6 | xAI / Grok |
-| `meta.list` | 14 | 14 | Meta AI / Llama |
-| `microsoft.list` | 9 | 8 | Microsoft Copilot / Bing AI |
-| `github-copilot.list` | 6 | 6 | GitHub Copilot |
-| `perplexity.list` | 5 | 5 | Perplexity |
-| `ai-coding.list` | 42 | 42 | Cursor / Cline / Replit / Bolt / v0 / Amazon Q / Zed 等 |
-| `ai-creative.list` | 23 | 23 | Runway / Suno / Firefly / HeyGen / Pika 等 |
-| `ai-platform.list` | 28 | 28 | HuggingFace / Together / Replicate / Mistral / Poe 等 |
-| `ai-app.list` | 11 | 11 | Character.AI / Pi / Grammarly / Otter 等 |
-| `ai-common.list` | 13 | 10 | Arkose 反爬 / LiveKit / MCP / Apple 智能中转 |
-| `ai-all.list` | 261 | 235 | 以上合并，给只想引一处的场景 |
+| 文件 | 条数 | 覆盖 |
+|---|---:|---|
+| `openai.list` | 18 | OpenAI / ChatGPT / Sora |
+| `anthropic.list` | 13 | Anthropic / Claude |
+| `google.list` | 51 | Gemini / DeepMind / NotebookLM / AI Studio / Labs / Antigravity |
+| `xai.list` | 6 | xAI / Grok |
+| `meta.list` | 14 | Meta AI / Llama |
+| `microsoft.list` | 8 | Microsoft Copilot / Bing AI |
+| `github-copilot.list` | 6 | GitHub Copilot |
+| `perplexity.list` | 5 | Perplexity |
+| `ai-coding.list` | 42 | Cursor / Cline / Replit / Bolt / v0 / Amazon Q / Zed 等 |
+| `ai-creative.list` | 23 | Runway / Suno / Firefly / HeyGen / Pika 等 |
+| `ai-platform.list` | 28 | HuggingFace / Together / Replicate / Mistral / Poe 等 |
+| `ai-app.list` | 11 | Character.AI / Pi / Grammarly / Otter 等 |
+| `ai-common.list` | 10 | Arkose 反爬 / LiveKit / MCP / Apple 智能中转 |
+| `ai-all.list` | 235 | 以上合并，给只想引一处的场景 |
 
-QX 版条数更少，是因为 QX 里 `HOST` 与同名 `HOST-SUFFIX` 并存时前者完全冗余，直接删掉了。
+文件头为 `# NAME` / `# TARGET` / `# UPDATED` / `# COUNT`，正文按产品线用 `# >` 分区。聚合版一个产品只出一个标题，内部不再细分。
 
-## 二、QuantumultX 专用版
+## 二、格式
 
-`qx/` 目录用 QX 原生 `HOST` 语法，**不需要资源解析器**（`opt-parser` 保持关闭即可）。
+QX 原生分流类型，不带策略：
 
-| 通用版 | QX 版 |
-|---|---|
-| `DOMAIN` | `HOST` |
-| `DOMAIN-SUFFIX` | `HOST-SUFFIX` |
-| `DOMAIN-KEYWORD` | `HOST-KEYWORD` |
+```
+HOST,api.x.ai
+HOST-SUFFIX,claude.ai
+HOST-KEYWORD,chatgpt-async-webps-prod-
+```
 
-`[filter_remote]` 引用写法：
+QX 支持的九种类型是 `HOST` / `HOST-SUFFIX` / `HOST-WILDCARD` / `HOST-KEYWORD` / `USER-AGENT` / `IP-CIDR` / `IP6-CIDR` / `GEOIP` / `IP-ASN`，**没有 `DOMAIN` 系**——那套写法要靠资源解析器转译才能跑。
+
+QX 里 `HOST` 与同名 `HOST-SUFFIX` 并存时前者完全冗余，已自动剔除，所以 261 条源规则落成 235 条。
+
+## 三、引用写法
+
+`[filter_remote]` 一行一个文件：
 
 ```
 https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/anthropic.list, tag=AI-Anthropic, force-policy=<你的策略组>, update-interval=86400, opt-parser=false, enabled=true
 ```
 
-**`force-policy` 不能省。** QX 要求每条规则都有对应策略，本规则集内不带策略，全靠引用处的 `force-policy` 指定；漏写会直接报错，开了解析器则会凭空生成一个同名策略组。
+**`force-policy` 不能省。** QX 要求每条规则都有对应策略，本规则集内不带策略，全靠引用处的 `force-policy` 指定；漏写会直接报错。
 
-**每份文件各自设策略。** 文件内不写策略是刻意的：13 份可以分别指向不同节点组（比如 Claude 走美国原生 IP、Gemini 走日本、编程工具走低倍率），换策略只需在 QX 里改策略偏好，不用回头改文件。同一份文件也能被多处引用、各给不同策略。
+**每份文件各自设策略。** 文件内不写策略是刻意的：13 份可以分别指向不同节点组（Claude 走美国原生 IP、Gemini 走日本、编程工具走低倍率），换策略只在 QX 里改策略偏好，不用回头改文件。
 
-其余参数按需：
+其余参数：
 
 | 参数 | 建议 | 原因 |
 |---|---|---|
-| `opt-parser` | `false` | 解析器会改写规则内的策略偏好，且不需要它——本规则集已是原生语法 |
+| `opt-parser` | `false` | 解析器会改写规则内的策略偏好，且本规则集已是原生语法，不需要 |
 | `inserted-resource` | 不写（默认 `false`） | 开启会把 AI 规则插到本地规则之前，抢掉本地修正规则 |
 | `update-interval` | `86400` | 秒为单位；`-1` 表示不自动更新 |
 
-### QX 的匹配顺序
+## 四、QX 的匹配顺序
 
-开启「分流匹配优化」后，QX 是**按类型全局排序**，不是按文件内行序：
+开「分流匹配优化」后按**类型全局排序**，不看文件内行序：
 
 ```
 host > host-suffix > host-keyword / host-wildcard > geoip = ip-cidr > user-agent
 ```
 
-所以：
+所以想让某个产品优先命中，靠的是 QX 里**拖动规则集条目的顺序**，不是文件排版。不开优化时才退回「本地 > 远程 > final」加行序。
 
-- 规则文件里 `HOST` 和 `HOST-SUFFIX` 谁写在前面不影响结果，这也是 QX 版能安全删掉冗余 `HOST` 行的依据。
-- 想让某个产品优先命中，靠的是 QX 里**拖动规则集条目的顺序**，不是文件内部排版。
-- 不开优化时，才退回「本地 > 远程 > final」加文件行序。
-
-## 三、通用版引用
-
-规则行为 `DOMAIN` / `DOMAIN-SUFFIX` / `DOMAIN-KEYWORD`，不带策略名，三端共用一份文件。
-
-| 客户端 | 引用写法 |
-|---|---|
-| Loon | `URL,policy=策略组,tag=AI-xxx,enabled=true` |
-| Surge | `RULE-SET,URL,策略组` |
-| QuantumultX | 用 `qx/` 版。通用版必须开 `opt-parser=true` 靠解析器转译，还可能生成多余策略组 |
-
-## 四、分发地址
+## 五、分发地址
 
 ```
-QX： https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/<文件名>
-通用：https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/<文件名>
+https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/<文件名>
 ```
 
 `fastly` 节点实测最快（0.6–1.0s），备选 `gcore.jsdelivr.net`。jsDelivr 对 `@main` 有约 12 小时缓存，需即时生效就把 `@main` 换成 commit 短 SHA。
 
-## 五、分组的实际用途
+## 六、分组的实际用途
 
 按产品拆开的唯一意义是**让不同产品走不同节点**：
 
@@ -97,13 +86,15 @@ QX： https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/<
 | AI 编程工具流量大，走便宜节点 | `ai-coding` 指向低倍率组 |
 | 只在意主流对话产品 | 只引 `openai` / `anthropic` / `google` |
 
-## 六、维护
+`ai-common` 是 Arkose 反爬、LiveKit、MCP 这类共用基础设施，**建议和对应主产品指向同一个策略组**，否则主站走美国、反爬走日本，登录验证更容易被拦。
 
-由 `_split_vendor.py` 从源清单按域名归属生成通用版，`_to_qx.py` 再转 QX 版。归属表 `BUCKETS`、分区表 `SECTIONS` 均在脚本内，域名匹配为「等于 / 子域 / 父域」三向匹配（避免 `pplx.ai` 被 `x.ai` 吃掉）。脚本强制校验：每条规则有且只有一个产品归属、每个产品内每条规则有且只有一个分区，否则拒绝写出。
+## 七、维护
 
-改通用版后重跑 `_to_qx.py`，QX 版自动同步；不要手改 `qx/` 下的文件。
+唯一源清单 `data/ai-core.list`（261 条），脚本 `data/_split_vendor.py` 生成全部 14 个文件。归属表 `BUCKETS`、分区表 `SECTIONS` 都在脚本内，域名匹配为「等于 / 子域 / 父域」三向匹配（避免 `pplx.ai` 被 `x.ai` 吃掉）。脚本强制校验：每条规则有且只有一个产品归属、每个产品内每条规则有且只有一个分区，否则拒绝写出。
 
-## 七、口径
+改规则只改源清单或归属表，然后重跑脚本；`rules/ai/qx/` 下的文件是产物，不要手改。
+
+## 八、口径
 
 - 只收**国外 AI**。国内团队产品（字节系 Coze / Cici / Trae、Manus 等）与国内可直连服务（Groq、OpenRouter、Midjourney）不在其中。
 - 已剔除非 AI 通用服务（Stripe / Sentry / Datadog / Intercom / Auth0 / Cloudflare 等整站规则）。

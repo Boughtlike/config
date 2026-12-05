@@ -1,9 +1,0 @@
-# NAME: AI Rules - Perplexity
-# UPDATED: 2026-12-05
-# COUNT: 5　FORMAT: 纯文本（Loon / Surge / QuantumultX）
-# > Perplexity
-DOMAIN-SUFFIX,perplexity.ai
-DOMAIN-SUFFIX,perplexity.com
-DOMAIN-SUFFIX,pplx.ai
-DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
-DOMAIN,pplx-res.cloudinary.com
