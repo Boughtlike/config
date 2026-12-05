@@ -1,6 +1,6 @@
 # AI 分流规则（QuantumultX 专用）
 
-国外 AI 服务分流规则，按**产品/厂商**拆分 13 份，另有 1 份聚合。全部用 QX 原生 `HOST` 语法，不依赖资源解析器。
+国外 AI 服务分流规则，按**产品/厂商**拆分 14 份，另有 1 份聚合。全部用 QX 原生 `HOST` 语法，不依赖资源解析器。
 
 ## 一、文件清单
 
@@ -14,10 +14,11 @@
 | `microsoft.list` | 8 | Microsoft Copilot / Bing AI |
 | `github-copilot.list` | 6 | GitHub Copilot |
 | `perplexity.list` | 5 | Perplexity |
+| `manus.list` | 2 | Manus（通用 Agent） |
 | `ai-coding.list` | 42 | Cursor / Cline / Replit / Bolt / v0 / Amazon Q / Zed 等 |
 | `ai-creative.list` | 23 | Runway / Suno / Firefly / HeyGen / Pika 等 |
 | `ai-platform.list` | 28 | HuggingFace / Together / Replicate / Mistral / Poe 等 |
-| `ai-app.list` | 13 | Manus / Hark / Wabi / Character.AI / Pi / Grammarly 等 |
+| `ai-app.list` | 11 | Hark / Wabi / Character.AI / Pi / Grammarly 等 |
 | `ai-common.list` | 10 | Arkose 反爬 / LiveKit / MCP / Apple 智能中转 |
 | `ai-all.list` | 241 | 以上合并，给只想引一处的场景 |
 
@@ -47,7 +48,7 @@ https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/anthrop
 
 **`force-policy` 不能省。** QX 要求每条规则都有对应策略，本规则集内不带策略，全靠引用处的 `force-policy` 指定；漏写会直接报错。
 
-**每份文件各自设策略。** 文件内不写策略是刻意的：13 份可以分别指向不同节点组（Claude 走美国原生 IP、Gemini 走日本、编程工具走低倍率），换策略只在 QX 里改策略偏好，不用回头改文件。
+**每份文件各自设策略。** 文件内不写策略是刻意的：14 份可以分别指向不同节点组（Claude 走美国原生 IP、Gemini 走日本、编程工具走低倍率），换策略只在 QX 里改策略偏好，不用回头改文件。
 
 其余参数：
 
@@ -90,12 +91,12 @@ https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/<文件
 
 ## 七、维护
 
-唯一源清单 `data/ai-core.list`（267 条），脚本 `data/_split_vendor.py` 生成全部 14 个文件。归属表 `BUCKETS`、分区表 `SECTIONS` 都在脚本内，域名匹配为「等于 / 子域 / 父域」三向匹配（避免 `pplx.ai` 被 `x.ai` 吃掉）。脚本强制校验：每条规则有且只有一个产品归属、每个产品内每条规则有且只有一个分区，否则拒绝写出。
+唯一源清单 `data/ai-core.list`（267 条），脚本 `data/_split_vendor.py` 生成全部 15 个文件。归属表 `BUCKETS`、分区表 `SECTIONS` 都在脚本内，域名匹配为「等于 / 子域 / 父域」三向匹配（避免 `pplx.ai` 被 `x.ai` 吃掉）。脚本强制校验：每条规则有且只有一个产品归属、每个产品内每条规则有且只有一个分区，否则拒绝写出。
 
 改规则只改源清单或归属表，然后重跑脚本；`rules/ai/qx/` 下的文件是产物，不要手改。
 
 ## 八、口径
 
-- 只收**国外 AI**。国内团队产品（字节系 Coze / Cici / Trae、Manus 等）与国内可直连服务（Groq、OpenRouter、Midjourney）不在其中。
+- 只收**国外 AI**。国内团队产品（字节系 Coze / Cici / Trae 等）与国内可直连服务（Groq、OpenRouter、Midjourney）不在其中。
 - 已剔除非 AI 通用服务（Stripe / Sentry / Datadog / Intercom / Auth0 / Cloudflare 等整站规则）。
 - Apple 系统域名（`siri.apple.com`、`guzzoni.apple.com`）不并入，避免影响中文 Siri 与来电筛选；仅保留 Apple 智能的 ChatGPT 中转域名，归在 `ai-common`。

@@ -144,6 +144,10 @@ HOST-SUFFIX,pplx.ai
 HOST,ppl-ai-file-upload.s3.amazonaws.com
 HOST,pplx-res.cloudinary.com
 
+# > Manus
+HOST-SUFFIX,manus.im
+HOST-SUFFIX,manuscdn.com
+
 # > AI 编程与开发工具
 HOST-SUFFIX,cursor-cdn.com
 HOST-SUFFIX,cursor.com
@@ -244,8 +248,6 @@ HOST-SUFFIX,poecdn.net
 HOST-SUFFIX,you.com
 
 # > 消费级 AI 应用
-HOST-SUFFIX,manus.im
-HOST-SUFFIX,manuscdn.com
 HOST-SUFFIX,hark.com
 HOST-SUFFIX,wabi.ai
 HOST-SUFFIX,character.ai
