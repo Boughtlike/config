@@ -1,8 +1,9 @@
 # NAME: AI Rules - All（QuantumultX 聚合）
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 236
+# COUNT: 237
 # > OpenAI / ChatGPT / Sora
+HOST,chat.com
 HOST-SUFFIX,chatgpt.com
 HOST-KEYWORD,chatgpt-async-webps-prod-
 HOST-SUFFIX,chatgpt.livekit.cloud

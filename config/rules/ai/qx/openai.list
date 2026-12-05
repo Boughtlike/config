@@ -1,8 +1,9 @@
 # NAME: AI Rules - OpenAI / ChatGPT / Sora
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 18
+# COUNT: 19
 # > ChatGPT 网页与客户端
+HOST,chat.com
 HOST-SUFFIX,chatgpt.com
 HOST-KEYWORD,chatgpt-async-webps-prod-
 HOST-SUFFIX,chatgpt.livekit.cloud
