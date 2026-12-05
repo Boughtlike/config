@@ -1,7 +1,10 @@
 # NAME: AI Rules - 消费级 AI 应用
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 9
+# COUNT: 11
+# > 个人助理
+HOST-SUFFIX,hark.com
+HOST-SUFFIX,wabi.ai
 # > 对话与陪伴
 HOST-SUFFIX,character.ai
 HOST-SUFFIX,inflection.ai
