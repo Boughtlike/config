@@ -1,7 +1,7 @@
-# AI 分流 · Perplexity
-# 条数：5　生成：2026-12-05
-# 格式：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD，策略在客户端引用处指定
-
+# NAME: AI Rules - Perplexity
+# UPDATED: 2026-12-05
+# COUNT: 5　FORMAT: 纯文本（Loon / Surge / QuantumultX）
+# > Perplexity
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,pplx.ai

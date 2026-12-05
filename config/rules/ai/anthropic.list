@@ -1,17 +1,19 @@
-# AI 分流 · Anthropic / Claude
-# 条数：13　生成：2026-12-05
-# 格式：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD，策略在客户端引用处指定
-
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,anthropic.team
+# NAME: AI Rules - Anthropic / Claude
+# UPDATED: 2026-12-05
+# COUNT: 13　FORMAT: 纯文本（Loon / Surge / QuantumultX）
+# > Claude 网页与客户端
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,claudemcpclient.com
-DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,claudeusercontent.com
+# > Claude Code 与 MCP
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+# > Anthropic 官网与 CDN
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,anthropic.team
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net

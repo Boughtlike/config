@@ -1,10 +1,7 @@
-# AI 分流 · 全量聚合（13 个分文件的合并结果，共 261 条）
-# 本文件由 _split_vendor.py 自动生成，请勿手工修改
-# 分文件见同目录：openai / anthropic / google / xai / meta / microsoft /
-#                github-copilot / perplexity / ai-coding / ai-creative /
-#                ai-platform / ai-app / ai-common
-
-# ---- OpenAI / ChatGPT / Sora（22 条）----
+# NAME: AI Rules - All（13 个分文件合并，共 261 条）
+# UPDATED: 2026-12-05
+# 自动生成，请勿手改；分文件见同目录
+# > OpenAI / ChatGPT / Sora（22 条）
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaistatsig.com
@@ -27,8 +24,7 @@ DOMAIN,openaicom.imgix.net
 DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
-
-# ---- Anthropic / Claude（13 条）----
+# > Anthropic / Claude（13 条）
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,claude.ai
@@ -42,8 +38,7 @@ DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
-
-# ---- Google Gemini / DeepMind / NotebookLM / Labs（69 条）----
+# > Google Gemini / DeepMind / NotebookLM / Labs（69 条）
 DOMAIN,ai.google.dev
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -113,16 +108,14 @@ DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
-
-# ---- xAI / Grok（6 条）----
+# > xAI / Grok（6 条）
 DOMAIN,api.x.ai
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokipedia.com
 DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,x.ai
-
-# ---- Meta AI / Llama（14 条）----
+# > Meta AI / Llama（14 条）
 DOMAIN,ai.developer.meta.com
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,aidemos.meta.com
@@ -137,8 +130,7 @@ DOMAIN,meta-ai-realtime.facebook.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
-
-# ---- Microsoft Copilot / Bing AI（9 条）----
+# > Microsoft Copilot / Bing AI（9 条）
 DOMAIN-SUFFIX,copilot-stg.com
 DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,copilot.com
@@ -148,23 +140,20 @@ DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,self.events.data.microsoft.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
-
-# ---- GitHub Copilot（6 条）----
+# > GitHub Copilot（6 条）
 DOMAIN,api.githubcopilot.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
-
-# ---- Perplexity（5 条）----
+# > Perplexity（5 条）
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
-
-# ---- AI 编程与开发工具（42 条）----
+# > AI 编程与开发工具（42 条）
 DOMAIN-SUFFIX,ampcode.com
 DOMAIN-SUFFIX,ampworkers.com
 DOMAIN-SUFFIX,augmentcode.com
@@ -207,8 +196,7 @@ DOMAIN-SUFFIX,tabnine.com
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,zed.dev
-
-# ---- 生成式创作（图像 / 视频 / 音频 / 设计）（23 条）----
+# > 生成式创作（图像 / 视频 / 音频 / 设计）（23 条）
 DOMAIN-SUFFIX,bfl.ai
 DOMAIN-SUFFIX,civitai.com
 DOMAIN-SUFFIX,clipdrop.co
@@ -232,8 +220,7 @@ DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,synthesia.io
 DOMAIN-SUFFIX,udio.com
-
-# ---- 模型托管与推理平台 / 聚合入口（28 条）----
+# > 模型托管与推理平台 / 聚合入口（28 条）
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN,chat.mistral.ai
 DOMAIN-SUFFIX,chutes.ai
@@ -262,8 +249,7 @@ DOMAIN-SUFFIX,replicate.delivery
 DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
 DOMAIN-SUFFIX,you.com
-
-# ---- 消费级 AI 应用（11 条）----
+# > 消费级 AI 应用（11 条）
 DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,diabrowser.com
 DOMAIN-SUFFIX,diabrowser.engineering
@@ -275,8 +261,7 @@ DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,otter.ai
 DOMAIN-SUFFIX,pi.ai
 DOMAIN-SUFFIX,vibes.ai
-
-# ---- 跨厂商共用基础设施（含 Apple 智能中转）（13 条）----
+# > 跨厂商共用基础设施（含 Apple 智能中转）（13 条）
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com

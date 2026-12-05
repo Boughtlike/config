@@ -1,13 +1,15 @@
-# AI 分流 · Microsoft Copilot / Bing AI
-# 条数：9　生成：2026-12-05
-# 格式：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD，策略在客户端引用处指定
-
+# NAME: AI Rules - Microsoft Copilot / Bing AI
+# UPDATED: 2026-12-05
+# COUNT: 9　FORMAT: 纯文本（Loon / Surge / QuantumultX）
+# > Copilot 客户端
 DOMAIN-SUFFIX,copilot-stg.com
 DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,copilot.com
 DOMAIN,copilot.microsoft.com
 DOMAIN-SUFFIX,copilot.microsoft.com
+# > Bing 与 M365 接入
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,self.events.data.microsoft.com
+# > 附件与实时会话
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com

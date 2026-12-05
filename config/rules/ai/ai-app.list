@@ -1,15 +1,17 @@
-# AI 分流 · 消费级 AI 应用
-# 条数：11　生成：2026-12-05
-# 格式：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD，策略在客户端引用处指定
-
+# NAME: AI Rules - 消费级 AI 应用
+# UPDATED: 2026-12-05
+# COUNT: 11　FORMAT: 纯文本（Loon / Surge / QuantumultX）
+# > 对话与陪伴
 DOMAIN-SUFFIX,character.ai
-DOMAIN-SUFFIX,diabrowser.com
-DOMAIN-SUFFIX,diabrowser.engineering
+DOMAIN-SUFFIX,inflection.ai
+DOMAIN-SUFFIX,pi.ai
+# > 办公与写作
 DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,grammarly.com
-DOMAIN-SUFFIX,inflection.ai
 DOMAIN-SUFFIX,jasper.ai
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,otter.ai
-DOMAIN-SUFFIX,pi.ai
+# > 浏览器等其它
+DOMAIN-SUFFIX,diabrowser.com
+DOMAIN-SUFFIX,diabrowser.engineering
 DOMAIN-SUFFIX,vibes.ai

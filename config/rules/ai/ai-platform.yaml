@@ -1,0 +1,34 @@
+# NAME: AI Rules - 模型托管与推理平台 / 聚合入口
+# UPDATED: 2026-12-05
+payload:
+# > 模型托管与推理
+- DOMAIN-SUFFIX,cerebras.ai
+- DOMAIN-SUFFIX,chutes.ai
+- DOMAIN-SUFFIX,deepinfra.com
+- DOMAIN-SUFFIX,fireworks.ai
+- DOMAIN-SUFFIX,h2o.ai
+- DOMAIN-SUFFIX,hermes-agent.nousresearch.com
+- DOMAIN-SUFFIX,hf.co
+- DOMAIN-SUFFIX,hf.space
+- DOMAIN-SUFFIX,huggingface.co
+- DOMAIN-SUFFIX,novita.ai
+- DOMAIN-SUFFIX,replicate.com
+- DOMAIN-SUFFIX,replicate.delivery
+- DOMAIN-SUFFIX,together.ai
+- DOMAIN-SUFFIX,together.xyz
+# > 模型厂商控制台
+- DOMAIN,chat.mistral.ai
+- DOMAIN-SUFFIX,cohere.ai
+- DOMAIN-SUFFIX,cohere.com
+- DOMAIN,console.mistral.ai
+- DOMAIN-SUFFIX,mistral.ai
+# > 本地运行与聚合入口
+- DOMAIN-SUFFIX,duck.ai
+- DOMAIN-SUFFIX,lmarena.ai
+- DOMAIN-SUFFIX,lmstudio.ai
+- DOMAIN-SUFFIX,ollama.com
+- DOMAIN-SUFFIX,openclaw.ai
+- DOMAIN-SUFFIX,phind.com
+- DOMAIN-SUFFIX,poe.com
+- DOMAIN-SUFFIX,poecdn.net
+- DOMAIN-SUFFIX,you.com
