@@ -1,7 +1,7 @@
 # NAME: AI Rules - AI 编程与开发工具
 # TARGET: QuantumultX（host 原生语法，无需资源解析器）
 # UPDATED: 2026-12-05
-# COUNT: 42
+# COUNT: 41
 # > Cursor
 HOST-SUFFIX,cursor-cdn.com
 HOST-SUFFIX,cursor.com
@@ -23,7 +23,6 @@ HOST-SUFFIX,kilo.ai
 HOST-SUFFIX,kilo.codes
 HOST-SUFFIX,kiro.dev
 HOST-SUFFIX,opencode.ai
-HOST-SUFFIX,qoder.com
 HOST-SUFFIX,sourcegraph.com
 HOST-SUFFIX,tabnine.com
 HOST-SUFFIX,zed.dev

@@ -15,12 +15,12 @@
 | `github-copilot.list` | 6 | GitHub Copilot |
 | `perplexity.list` | 5 | Perplexity |
 | `manus.list` | 3 | Manus（通用 Agent） / Cue（个人生活 Agent） |
-| `ai-coding.list` | 42 | Cursor / Cline / Replit / Bolt / v0 / Amazon Q / Zed 等 |
+| `ai-coding.list` | 41 | Cursor / Cline / Replit / Bolt / v0 / Amazon Q / Zed 等 |
 | `ai-creative.list` | 23 | Runway / Suno / Firefly / HeyGen / Pika 等 |
 | `ai-platform.list` | 28 | HuggingFace / Together / Replicate / Mistral / Poe 等 |
 | `ai-app.list` | 11 | Hark / Wabi / Character.AI / Pi / Grammarly 等 |
 | `ai-common.list` | 10 | Arkose 反爬 / LiveKit / MCP / Apple 智能中转 |
-| `ai-all.list` | 242 | 以上合并，给只想引一处的场景 |
+| `ai-all.list` | 241 | 以上合并，给只想引一处的场景 |
 
 文件头为 `# NAME` / `# TARGET` / `# UPDATED` / `# COUNT`，正文按产品线用 `# >` 分区。聚合版一个产品只出一个标题，内部不再细分。
 
@@ -36,7 +36,7 @@ HOST-KEYWORD,chatgpt-async-webps-prod-
 
 QX 支持的九种类型是 `HOST` / `HOST-SUFFIX` / `HOST-WILDCARD` / `HOST-KEYWORD` / `USER-AGENT` / `IP-CIDR` / `IP6-CIDR` / `GEOIP` / `IP-ASN`，**没有 `DOMAIN` 系**——那套写法要靠资源解析器转译才能跑。
 
-QX 里 `HOST` 与同名 `HOST-SUFFIX` 并存时前者完全冗余，已自动剔除，所以 268 条源规则落成 242 条。
+QX 里 `HOST` 与同名 `HOST-SUFFIX` 并存时前者完全冗余，已自动剔除，所以 267 条源规则落成 241 条。
 
 ## 三、引用写法
 
@@ -91,12 +91,12 @@ https://fastly.jsdelivr.net/gh/Boughtlike/config@main/config/rules/ai/qx/<文件
 
 ## 七、维护
 
-唯一源清单 `data/ai-core.list`（268 条），脚本 `data/_split_vendor.py` 生成全部 15 个文件。归属表 `BUCKETS`、分区表 `SECTIONS` 都在脚本内，域名匹配为「等于 / 子域 / 父域」三向匹配（避免 `pplx.ai` 被 `x.ai` 吃掉）。脚本强制校验：每条规则有且只有一个产品归属、每个产品内每条规则有且只有一个分区，否则拒绝写出。
+唯一源清单 `data/ai-core.list`（267 条），脚本 `data/_split_vendor.py` 生成全部 15 个文件。归属表 `BUCKETS`、分区表 `SECTIONS` 都在脚本内，域名匹配为「等于 / 子域 / 父域」三向匹配（避免 `pplx.ai` 被 `x.ai` 吃掉）。脚本强制校验：每条规则有且只有一个产品归属、每个产品内每条规则有且只有一个分区，否则拒绝写出。
 
 改规则只改源清单或归属表，然后重跑脚本；`rules/ai/qx/` 下的文件是产物，不要手改。
 
 ## 八、口径
 
-- 只收**国外 AI**。国内团队产品（字节系 Coze / Cici / Trae 等）与国内可直连服务（Groq、OpenRouter、Midjourney）不在其中。
+- 只收**国内直连不通**的 AI 服务。判据是**实测直连可达性**，不看团队国籍或 DNS 托管商——例如 `qoder.com` 直连 200 故不收，`lovart.ai` 虽用阿里云 DNS 但直连被重置故收。
 - 已剔除非 AI 通用服务（Stripe / Sentry / Datadog / Intercom / Auth0 / Cloudflare 等整站规则）。
 - Apple 系统域名（`siri.apple.com`、`guzzoni.apple.com`）不并入，避免影响中文 Siri 与来电筛选；仅保留 Apple 智能的 ChatGPT 中转域名，归在 `ai-common`。
